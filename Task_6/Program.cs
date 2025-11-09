@@ -4,9 +4,15 @@ using System.Linq;
 
 class ReverserAndFilter
 {
-    public List<int> ExcludeDivisibleBy(IEnumerable<int> nums, int n)
+    private Predicate<int> filter;
+
+    public void SetFilter(int n)
     {
-        Predicate<int> filter = x => x % n != 0;
+        filter = x => x % n != 0;
+    }
+
+    public List<int> ExcludeDivisibleBy(IEnumerable<int> nums)
+    {
         return nums.Reverse().Where(x => filter(x)).ToList();
     }
 }
@@ -20,7 +26,8 @@ class Program
         int divisor = int.Parse(Console.ReadLine()!);
 
         ReverserAndFilter filter = new ReverserAndFilter();
-        var result = filter.ExcludeDivisibleBy(nums, divisor);
+        filter.SetFilter(divisor);
+        var result = filter.ExcludeDivisibleBy(nums);
 
         Console.WriteLine(string.Join(" ", result));
     }
