@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\bin\Debug\net9.0\Task_10.exe
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\bin\Debug\net9.0\Task_10.deps.json
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\bin\Debug\net9.0\Task_10.runtimeconfig.json
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\bin\Debug\net9.0\Task_10.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\bin\Debug\net9.0\Task_10.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\obj\Debug\net9.0\Task_10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\obj\Debug\net9.0\Task_10.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\obj\Debug\net9.0\Task_10.AssemblyInfo.cs
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\obj\Debug\net9.0\Task_10.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\obj\Debug\net9.0\Task_10.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\obj\Debug\net9.0\refint\Task_10.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\obj\Debug\net9.0\Task_10.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\obj\Debug\net9.0\Task_10.genruntimeconfig.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №14\Task_10\obj\Debug\net9.0\ref\Task_10.dll
